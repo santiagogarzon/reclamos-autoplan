@@ -5,6 +5,7 @@ import JsonLd from "@/components/JsonLd";
 
 import Hero from "@/components/sections/Hero";
 import Story from "@/components/sections/Story";
+import VideoStories from "@/components/sections/VideoStories";
 import Problems from "@/components/sections/Problems";
 import HowItWorks from "@/components/sections/HowItWorks";
 import About from "@/components/sections/About";
@@ -25,6 +26,7 @@ export default function HomePage() {
         <Story />
         <Problems />
         <HowItWorks />
+        <VideoStories />
         <About />
         <CasesWeHandle />
         <Testimonials />

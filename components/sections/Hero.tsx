@@ -1,4 +1,4 @@
-import Image from "next/image";
+import LoopVideo from "@/components/ui/LoopVideo";
 import { SITE_CONFIG, WHATSAPP_HREF } from "@/lib/constants";
 import WhatsAppLink from "@/components/ui/WhatsAppLink";
 
@@ -58,13 +58,10 @@ export default function Hero() {
           {/* Portrait */}
           <div className="portrait-wrap reveal">
             <div className="portrait">
-              <Image
-                src="/images/espera-garage.jpg"
-                alt="Hombre con un calendario de marzo marcado, frente a su garage vacío esperando el auto del plan de ahorro"
-                fill
-                style={{ objectFit: "cover", objectPosition: "center 35%" }}
-                priority
-                sizes="(max-width: 880px) 420px, 50vw"
+              <LoopVideo
+                src="/videos/espera-calendario.mp4"
+                poster="/videos/espera-calendario.jpg"
+                label="Hombre frente a su garage vacío sosteniendo un calendario de marzo marcado"
               />
               <div className="portrait-veil" aria-hidden="true" />
               <p className="ph-note">La fecha estimada pasó. El garage sigue vacío.</p>
