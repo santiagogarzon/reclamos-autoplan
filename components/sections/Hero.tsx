@@ -16,15 +16,16 @@ export default function Hero() {
           {/* Copy */}
           <div>
             <div className="hero-eyebrow">
-              <span className="eyebrow">Abogado especializado en autoplanes</span>
+              <span className="eyebrow">Planes de ahorro con entrega demorada</span>
             </div>
             <h1>
-              ¿Te demoraron la entrega de tu auto de{" "}
-              <em>autoplan</em>?
+              Pasó la fecha y tu auto de{" "}
+              <em>autoplan</em> no llega
             </h1>
             <p className="hero-lead">
-              Si ya pagaste tus cuotas y no entregaron el vehículo, tenés derecho a
-              reclamar. Más de {SITE_CONFIG.successCases} casos favorables en toda Argentina.
+              Te dieron una fecha estimada de entrega, pasaron meses o hasta más de un
+              año, y seguís pagando cuotas sin auto. Contanos tu caso por WhatsApp:
+              lo revisamos sin costo y te decimos qué podés reclamar.
             </p>
             <div className="hero-cta">
               <WhatsAppLink
@@ -32,10 +33,10 @@ export default function Hero() {
                 className="btn btn-wa btn-lg"
               >
                 {WA_SVG}
-                Consultar por WhatsApp
+                Consultar gratis por WhatsApp
               </WhatsAppLink>
-              <a href="#casos" className="btn btn-ghost btn-lg">
-                Ver si mi caso aplica
+              <a href="#tu-caso" className="btn btn-ghost btn-lg">
+                ¿Me pasa esto?
               </a>
             </div>
             <ul className="hero-trust">
@@ -58,15 +59,15 @@ export default function Hero() {
           <div className="portrait-wrap reveal">
             <div className="portrait">
               <Image
-                src="/logo-emblem.png"
-                alt="Reclamos Autoplan – emblema de justicia y autoplan"
+                src="/images/espera-garage.jpg"
+                alt="Hombre con un calendario de marzo marcado, frente a su garage vacío esperando el auto del plan de ahorro"
                 fill
-                style={{ objectFit: "cover", objectPosition: "center" }}
+                style={{ objectFit: "cover", objectPosition: "center 35%" }}
                 priority
                 sizes="(max-width: 880px) 420px, 50vw"
               />
               <div className="portrait-veil" aria-hidden="true" />
-              <p className="ph-note">Nicolás Silva · Abogado matrícula Córdoba</p>
+              <p className="ph-note">La fecha estimada pasó. El garage sigue vacío.</p>
             </div>
             <div className="portrait-badge">
               <span className="pb-num">+{SITE_CONFIG.successCases}</span>

@@ -14,11 +14,11 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_CONFIG.canonicalUrl),
   title: {
-    default: `¿Demoran tu auto de autoplan? | ${SITE_CONFIG.lawyer} – Abogado`,
+    default: `¿No te entregaron el auto de autoplan en fecha? | ${SITE_CONFIG.lawyer} – Abogado`,
     template: `%s | ${SITE_CONFIG.lawyer} – Abogado`,
   },
   description:
-    "Si pagaste cuotas y no entregaron tu auto de autoplan, podés reclamar. Nicolás Silva, abogado en Córdoba, Argentina, con más de 100 casos favorables en reclamos por demoras e incumplimientos de planes de ahorro.",
+    "Si pasó la fecha estimada de entrega y tu auto de plan de ahorro no llega, incluso más de un año después, podés reclamar. Consulta gratis por WhatsApp con Nicolás Silva, abogado en Córdoba, Argentina.",
   keywords: [
     "autoplan demora",
     "plan de ahorro demora entrega",
@@ -47,12 +47,12 @@ export const metadata: Metadata = {
     locale: "es_AR",
     url: SITE_CONFIG.canonicalUrl,
     siteName: SITE_CONFIG.name,
-    title: "¿Te demoraron la entrega de tu auto de autoplan?",
+    title: "¿Pasó la fecha y tu auto de autoplan no llega?",
     description:
       "Más de 100 casos favorables en reclamos por demoras en autoplanes. Consultá gratis con Nicolás Silva, abogado en Córdoba.",
     images: [
       {
-        url: "/og-image.png",
+        url: "/og-image.jpg",
         width: 1200,
         height: 630,
         alt: "Reclamos Autoplan – Nicolás Silva Abogado",
@@ -61,10 +61,10 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "¿Te demoraron la entrega de tu auto de autoplan?",
+    title: "¿Pasó la fecha y tu auto de autoplan no llega?",
     description:
       "Más de 100 casos favorables. Consultá gratis con Nicolás Silva, abogado especialista en reclamos de autoplanes.",
-    images: ["/og-image.png"],
+    images: ["/og-image.jpg"],
   },
   alternates: {
     canonical: SITE_CONFIG.canonicalUrl,

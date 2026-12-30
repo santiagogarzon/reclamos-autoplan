@@ -15,13 +15,13 @@ export default function FinalCTA() {
           Consultas abiertas · Sin costo · Respuesta rápida
         </div>
         <h2>
-          No sigas esperando
+          Tu auto tenía fecha.
           <br />
-          <em>respuestas que no llegan</em>
+          <em>No sigas esperando sin respuesta</em>
         </h2>
         <p>
-          Contanos tu caso y vemos cómo avanzar. La consulta inicial no tiene
-          costo y te ayuda a entender qué opciones tenés.
+          Si la fecha estimada de entrega ya pasó, contanos tu caso y vemos cómo
+          avanzar. La consulta inicial no tiene costo.
         </p>
         <div style={{ display: "flex", flexWrap: "wrap", gap: "14px", justifyContent: "center" }}>
           <WhatsAppLink location="final_cta" className="btn btn-wa btn-lg">

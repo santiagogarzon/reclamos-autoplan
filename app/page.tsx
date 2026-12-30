@@ -4,6 +4,7 @@ import WhatsAppButton from "@/components/ui/WhatsAppButton";
 import JsonLd from "@/components/JsonLd";
 
 import Hero from "@/components/sections/Hero";
+import Story from "@/components/sections/Story";
 import Problems from "@/components/sections/Problems";
 import HowItWorks from "@/components/sections/HowItWorks";
 import About from "@/components/sections/About";
@@ -21,6 +22,7 @@ export default function HomePage() {
       <Header />
       <main>
         <Hero />
+        <Story />
         <Problems />
         <HowItWorks />
         <About />

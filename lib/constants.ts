@@ -7,7 +7,7 @@ export const SITE_CONFIG = {
   // Replace with real WhatsApp number: country code (54) + area code + number, no spaces or dashes
   whatsappNumber: "5493512319509",
   whatsappMessage:
-    "Hola, quiero consultar sobre una demora en la entrega de mi auto de autoplan.",
+    "Hola, no me entregaron el auto de mi plan de ahorro en la fecha estimada y quiero consultar mi caso.",
   domain: "https://www.reclamoautoplan.com.ar",
   canonicalUrl: "https://www.reclamoautoplan.com.ar",
   successCases: "100",
@@ -22,6 +22,11 @@ export const FAQS = [
     question: "¿Es normal que se demore la entrega de un auto de autoplan?",
     answer:
       "Las demoras pueden ocurrir, pero cuando se extienden demasiado o no se cumplen las condiciones prometidas, puede tratarse de un incumplimiento. En esos casos, el consumidor tiene herramientas para reclamar.",
+  },
+  {
+    question: "Pasó más de un año desde la fecha estimada. ¿Todavía puedo reclamar?",
+    answer:
+      "Sí. Que haya pasado mucho tiempo no te quita la posibilidad de reclamar; al contrario, una espera tan larga suele ser parte del incumplimiento. Lo importante es revisar el contrato, los pagos y lo que te comunicaron sobre la entrega.",
   },
   {
     question: "¿Cuánto puede tardar la entrega de un autoplan?",
@@ -56,11 +61,11 @@ export const FAQS = [
 ];
 
 export const PROBLEMS = [
+  "Pasó la fecha estimada de entrega y el auto no llega",
+  "Llevás meses, o más de un año, esperando y seguís pagando cuotas",
   "Te prometieron una fecha de entrega y la siguen postergando",
-  "Pagaste cuotas o integraste y el vehículo no aparece",
   "La concesionaria o administradora no te da respuestas claras",
   "Te cambian condiciones o plazos sin explicación",
-  "Sentís que estás atrapado en el plan sin solución",
 ];
 
 export const CASES = [
