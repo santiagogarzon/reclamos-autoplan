@@ -54,6 +54,7 @@ export default function Footer() {
           <div className="footer-col">
             <h4>Legal</h4>
             <ul>
+              <li><Link href="/no-me-entregan-el-auto-plan-de-ahorro">No me entregan el auto</Link></li>
               <li><Link href="/demora-entrega-autoplan">Demora en entrega</Link></li>
               <li><Link href="/reclamo-plan-ahorro">Reclamo plan ahorro</Link></li>
               <li><Link href="/salir-del-autoplan">Salir del autoplan</Link></li>

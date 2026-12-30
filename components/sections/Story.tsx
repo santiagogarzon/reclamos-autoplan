@@ -66,6 +66,9 @@ export default function Story() {
             Me pasa esto: quiero consultar
           </WhatsAppLink>
           <p className="story-note">
+            <a href="/no-me-entregan-el-auto-plan-de-ahorro" className="arrow-link">Qué hacer si no te entregan el auto →</a>
+          </p>
+          <p className="story-note">
             Consulta sin costo. Imágenes ilustrativas: cada caso se analiza en
             particular y el resultado depende de cada situación.
           </p>

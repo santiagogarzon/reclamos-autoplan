@@ -13,6 +13,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 1,
     },
     {
+      url: `${base}/no-me-entregan-el-auto-plan-de-ahorro`,
+      lastModified: now,
+      changeFrequency: "monthly",
+      priority: 0.95,
+    },
+    {
       url: `${base}/demora-entrega-autoplan`,
       lastModified: now,
       changeFrequency: "monthly",
