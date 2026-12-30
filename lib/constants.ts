@@ -8,8 +8,8 @@ export const SITE_CONFIG = {
   whatsappNumber: "5493512319509",
   whatsappMessage:
     "Hola, quiero consultar sobre una demora en la entrega de mi auto de autoplan.",
-  domain: "https://reclamosautoplan.com.ar",
-  canonicalUrl: "https://reclamosautoplan.com.ar",
+  domain: "https://www.reclamoautoplan.com.ar",
+  canonicalUrl: "https://www.reclamoautoplan.com.ar",
   successCases: "100",
 };
 
